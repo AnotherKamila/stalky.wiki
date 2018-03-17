@@ -1,5 +1,5 @@
-Welcome to the stalkme wiki!
+Welcome to the stalky wiki!
 
 Relevant pages:
 
-- [[Installation]]
+- [[Installation and Deployment]]

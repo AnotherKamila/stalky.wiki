@@ -1,10 +1,24 @@
+Installation
+============
+
 Requires `python3` (for the server) and `node` (for building the web UI). Install these using your package manager, for example:
 ```sh
 sudo apt-get install python3 nodejs
 ```
 
-## I don't want to install nodejs!
+Then clone the repository, type `make run`, open <http://localhost:8500> and enjoy!
+```
+git clone https://github.com/AnotherKamila/stalky.git
+cd stalky
+make run
+```
 
-TODO this is not actually done -- I still need to publish the bundle.js
+I don't want to install nodejs!
+-------------------------------
 
-It is only used to build the web UI (which is static files only). If you prefer, you can [download the pre-built `bundle.js`] and place it in the `webui` subfolder instead of compiling it yourself.
+Node is only used to install elm, which is used to build the web UI (which is static files only). If you prefer, you can use the pre-built `bundle.js` instead of compiling it yourself. That way you can run this without `nodejs`. Run `make dontbuild` before `make run` to do that. Remember to re-run `make dontbuild` every time you pull/checkout/anything like that.
+
+Deployment tips
+===============
+
+TODO

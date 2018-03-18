@@ -1,7 +1,7 @@
 Built-in Integrations
 =====================
 
-None so far, but stay tuned! I intend to integrate at least the [Oura ring](https://ouraring.com/) and maybe [Clue](https://helloclue.com/).
+None so far, but stay tuned! I intend to integrate with at least the [Oura ring](https://ouraring.com/) and maybe [Clue](https://helloclue.com/).
 
 Integrate with a bunch of things via IFTTT
 ==========================================

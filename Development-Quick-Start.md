@@ -31,16 +31,4 @@ If you want the live-reloading devserver, `sudo npm install -g elm-live`, then `
 
 ### :warning: Important: Committing the pre-built bundle.js
 
-In order to simplify deployment, a pre-built `bundle.js` is included in the repo. Therefore, if you make any changes to the web UI, you **must** make sure to commit the correct thing! The easiest way to ensure that is to add a git pre-commit hook:
-
-Save this as `.git/hooks/pre-commit`, then `chmod +x .git/hooks/pre-commit`:
-```
-#!/bin/sh
-
-exec 1>&2
-set -e
-
-(cd webui; make build)
-cp webui/public/bundle.js webui/prebuilt-bundle.js
-git add webui/prebuilt-bundle.js
-```
+In order to simplify deployment, a pre-built `bundle.js` is included in the repo. Therefore, if you make any changes to the web UI, you **must** make sure to commit the correct thing! The easiest way to ensure that is to add a git pre-commit hook: run `make dev-git-hooks` to set up a pre-commit hook which builds and adds the file on commit.

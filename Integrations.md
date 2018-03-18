@@ -1,3 +1,8 @@
+Built-in Integrations
+=====================
+
+None so far, but stay tuned! I intend to integrate at least the [Oura ring](https://ouraring.com/) and maybe [Clue](https://helloclue.com/).
+
 Integrate with a bunch of things via IFTTT
 ==========================================
 
@@ -10,7 +15,7 @@ Integrate with a bunch of things via IFTTT
 - "What do you want the Assistant to say in response?" → `Logged $ #.`
 
 "That" → Webhook
-- "URL" → `https://username:password@yourstalkydomain.com`
+- "URL" → `https://username:password@yourstalkydomain.com/track/`
 - "Method" → `POST`
 - "Content Type" → `text/plain`
 - "Body" → `{{TextField}} {{NumberField}}`

@@ -5,20 +5,19 @@ Requirements
 
 - `python3` for the server
   - The easiest way to get Python 3 is to install it using your package manager, e.g. `apt-get install python3`. Versions >= 3.5 are tested, 3.4 probably works too.
+- `pipenv`, because `pipenv` is awesome. Install using `pip3 install --user pipenv` or something, see [docs](https://docs.pipenv.org/install/).
 - If you won't ever change the web UI, including the bits that send requests to the server, you can do without elm and just use the pre-compiled bundle.js as mentioned in [[Installation|Installation-and-Deployment#i-dont-want-to-install-nodejs]]. Otherwise see [below](#working-on-the-web-ui).
 
 Working on the server
 =====================
 
-The server is split into two parts: this repo pulls it all together, while [csvtsdb]() provides the CSV-backed database. This separation will make more sense in the future. Right now it's kinda stupid actually.
+The server is split into two parts: this repo pulls it all together, while [csvtsdb](https://github.com/AnotherKamila/csvtsdb) provides the CSV-backed database. This separation will make more sense in the future. Right now it's kinda stupid actually.
 
-It's just standard python/twisted, nothing special here. `server.py` is the entry point. Note that at the moment, there is no auto-reload, so you have to manually restart the server when you make changes. (TODO fix that!)
+It's just standard python/twisted, nothing special here. `server.py` is the entry point. Note that at the moment, there is no auto-reload, so you have to manually restart the server when you make changes. (TODO I should fix that!)
 
-You can use `make venv` to prepare a venv, and `make run` to install dependencies and run `server.py`.
+You can use `make run` to install dependencies and run `server.py`.
 
-There's `requirements-fresh.txt` for version-less top-level dependencies.
-
-If you happen to run `pip freeze > requirements.txt`, please remove `pkg-resources` from the file, as this breaks the install for some reason.
+[Pipenv](https://docs.pipenv.org/install/) is used for managing dependencies and everything.
 
 Working on the web UI
 =====================

@@ -13,7 +13,7 @@ Working on the server
 
 The server is split into two parts: this repo pulls it all together, while [csvtsdb](https://github.com/AnotherKamila/csvtsdb) provides the CSV-backed database. This separation will make more sense in the future. Right now it's kinda stupid actually.
 
-It's just standard python/twisted, nothing special here. `server.py` is the entry point. Note that at the moment, there is no auto-reload, so you have to manually restart the server when you make changes. (TODO I should fix that!)
+It's just standard python+[twisted](https://twistedmatrix.com/trac/wiki/Documentation), nothing special here. `server.py` is the entry point. Note that at the moment, there is no auto-reload, so you have to manually restart the server when you make changes. (TODO I should fix that!)
 
 You can use `make run` to install dependencies and run `server.py`.
 
